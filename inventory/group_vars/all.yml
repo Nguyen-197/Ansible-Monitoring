@@ -1,0 +1,12 @@
+---
+node_exporter_version: "1.12.1"
+node_exporter_port: 9100
+
+prometheus_version: "3.13.1"
+prometheus_port: 9090
+prometheus_retention_time: "30d"
+prometheus_retention_size: "40GB"
+prometheus_scrape_interval: "15s"
+
+grafana_port: 3000
+
